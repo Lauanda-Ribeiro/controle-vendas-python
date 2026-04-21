@@ -23,6 +23,7 @@ def registrar_venda_interface():
         "preco": preco
     })
 
+
     salvar_vendas()
     atualizar_lista()
 
